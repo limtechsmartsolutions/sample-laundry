@@ -5,6 +5,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Launclean - Professional Laundry Services at Your Doorstep",
   description: "Get clean, fresh laundry delivered to your doorstep. Outstanding wash, dry cleaning, specialty care, and pickup services.",
+  icons: {
+    icon: "/image-logo.png",
+  },
 };
 
 export default function RootLayout({

@@ -18,17 +18,17 @@ export default function AboutTeam() {
     {
       name: "James Mitchel",
       role: "Stain Removal Expert",
-      image: "/team2.png",
+      image: "/team3.png",
     },
     {
       name: "Sophie Nguyen",
       role: "Customer Service Champion",
-      image: "/team3.png",
+      image: "/team4.png",
     },
     {
       name: "Michael Thompson",
       role: "Delivery Hero",
-      image: "/team4.png",
+      image: "/team2.png",
     },
   ];
 
